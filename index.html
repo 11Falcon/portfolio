@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soufiane Dkhissi — AI Engineer & Data Scientist</title>
+  <meta name="description" content="Portfolio de Soufiane Dkhissi, Ingénieur Intelligence Artificielle & Data Science. LLM Evaluation, MLOps, Deep Learning." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>" />
+</head>
+<body>
+  <!-- Animated background -->
+  <div class="bg-grid"></div>
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav-logo">SD<span>.</span></a>
+    <nav class="nav-links">
+      <a href="#about" data-i18n="nav_about">À propos</a>
+      <a href="#projects" data-i18n="nav_projects">Projets</a>
+      <a href="#skills" data-i18n="nav_skills">Compétences</a>
+      <a href="#education" data-i18n="nav_education">Parcours</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+        <span class="lang-active">FR</span><span class="lang-sep">/</span><span class="lang-inactive">EN</span>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-inner">
+      <p class="hero-greeting" data-i18n="hero_greeting">Bonjour, je suis</p>
+      <h1 class="hero-name">Soufiane Dkhissi</h1>
+      <h2 class="hero-role">
+        <span class="role-text" id="roleText"></span><span class="cursor">|</span>
+      </h2>
+      <p class="hero-bio" data-i18n="hero_bio">
+        Ingénieur en Intelligence Artificielle &amp; Data Science. Je conçois et évalue
+        des systèmes basés sur les LLMs, du prototype à la production — évaluation de modèles
+        frontier, MLOps, RAG et deep learning appliqué.
+      </p>
+      <div class="hero-meta">
+        <span class="meta-item">📍 <span data-i18n="hero_location">Vitry-sur-Seine, Île-de-France</span></span>
+        <span class="meta-item">💼 <span data-i18n="hero_status">AI Engineer @ Mistral AI</span></span>
+      </div>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary" data-i18n="hero_cta1">Voir mes projets</a>
+        <a href="#contact" class="btn btn-ghost" data-i18n="hero_cta2">Me contacter</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/11Falcon" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.5v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.9 1.2 1.9 1.2 3.2 0 4.6-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.5 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/soufiane-dkhissi-555061240/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.3a1.7 1.7 0 110-3.4 1.7 1.7 0 010 3.4zM19 19h-3v-4.7c0-1.1 0-2.6-1.6-2.6S12.6 13 12.6 14.2V19h-3v-9h2.9v1.2h.1a3.2 3.2 0 012.9-1.6c3.1 0 3.7 2 3.7 4.7z"/></svg>
+        </a>
+        <a href="mailto:dkhissi11soufiane@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="scroll-hint"><span></span></div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="section-head">
+      <span class="section-num">01</span>
+      <h2 class="section-title" data-i18n="about_title">À propos</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p data-i18n="about_p1">
+          Je suis ingénieur IA passionné par la transformation de problèmes métier complexes
+          en solutions techniques concrètes. Mon expertise couvre l'ensemble du cycle de vie
+          des modèles : de la recherche et du prototypage jusqu'au déploiement en production.
+        </p>
+        <p data-i18n="about_p2">
+          Aujourd'hui chez <strong>Mistral AI</strong>, je travaille sur l'évaluation de LLMs
+          frontier. Auparavant, j'ai optimisé des pipelines d'inférence médicale en MLOps et
+          construit des chatbots RAG en entreprise. J'aime apprendre vite, partager, et livrer.
+        </p>
+        <div class="about-langs">
+          <div class="lang-pill"><strong>Français</strong><span>C1</span></div>
+          <div class="lang-pill"><strong>English</strong><span>C1</span></div>
+          <div class="lang-pill"><strong>العربية</strong><span data-i18n="native">Langue maternelle</span></div>
+        </div>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card"><span class="stat-num" data-count="3">0</span><span class="stat-label" data-i18n="stat_exp">Expériences pro</span></div>
+        <div class="stat-card"><span class="stat-num" data-count="30">0</span><span class="stat-suffix">%</span><span class="stat-label" data-i18n="stat_speed">Inférence accélérée</span></div>
+        <div class="stat-card"><span class="stat-num" data-count="50">0</span><span class="stat-suffix">%</span><span class="stat-label" data-i18n="stat_time">Temps de traitement réduit</span></div>
+        <div class="stat-card"><span class="stat-num" data-count="20">0</span><span class="stat-suffix">+</span><span class="stat-label" data-i18n="stat_tech">Technologies maîtrisées</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects / Experience -->
+  <section class="section" id="projects">
+    <div class="section-head">
+      <span class="section-num">02</span>
+      <h2 class="section-title" data-i18n="projects_title">Projets &amp; Expériences</h2>
+    </div>
+    <div class="projects">
+
+      <article class="project-card">
+        <div class="project-top">
+          <div class="project-tag-row">
+            <span class="project-company">Mistral AI</span>
+            <span class="project-date">Mai 2026 — <span data-i18n="present">Présent</span></span>
+          </div>
+          <h3 class="project-title" data-i18n="proj1_title">Évaluation de LLMs Frontier</h3>
+          <p class="project-role">AI Engineer — LLM Evaluation · Paris</p>
+        </div>
+        <ul class="project-list">
+          <li data-i18n="proj1_b1">Évaluation qualitative et quantitative de réponses générées par des LLMs frontier (pertinence, cohérence, alignement, sécurité).</li>
+          <li data-i18n="proj1_b2">Conception et optimisation de prompts complexes pour les benchmarks et l'amélioration des performances.</li>
+          <li data-i18n="proj1_b3">Définition de guidelines d'évaluation et de critères qualité pour les données d'entraînement.</li>
+        </ul>
+        <div class="project-stack">
+          <span>LLM Evaluation</span><span>Prompt Engineering</span><span>RLHF</span><span>Benchmarking</span><span>NLP</span><span>Python</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-top">
+          <div class="project-tag-row">
+            <span class="project-company">Theraclion</span>
+            <span class="project-date">Avr. 2025 — Oct. 2025</span>
+          </div>
+          <h3 class="project-title" data-i18n="proj2_title">Pipeline MLOps de Segmentation Médicale</h3>
+          <p class="project-role" data-i18n="proj2_role">Stagiaire MLOps · Île-de-France</p>
+        </div>
+        <ul class="project-list">
+          <li data-i18n="proj2_b1">Optimisation de modèles de segmentation médicale (U-Net) via TensorRT et ONNX, réduisant les temps d'inférence de 30%.</li>
+          <li data-i18n="proj2_b2">Mise en place d'un pipeline d'inférence en production via Triton Inference Server avec communication par sockets.</li>
+          <li data-i18n="proj2_b3">Augmentation et traitement de données échographiques pour l'entraînement des modèles.</li>
+          <li data-i18n="proj2_b4">Suivi expérimental et traçabilité des modèles avec MLflow et ClearML.</li>
+        </ul>
+        <div class="project-stack">
+          <span>PyTorch</span><span>Triton</span><span>TensorRT</span><span>ONNX</span><span>Docker</span><span>AWS</span><span>MLflow</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-top">
+          <div class="project-tag-row">
+            <span class="project-company">SIANA (SMMRGV)</span>
+            <span class="project-date">2024</span>
+          </div>
+          <h3 class="project-title" data-i18n="proj3_title">Chatbot RAG &amp; Digitalisation</h3>
+          <p class="project-role" data-i18n="proj3_role">Ingénieur IA / Full Stack · Tanger, Maroc</p>
+        </div>
+        <ul class="project-list">
+          <li data-i18n="proj3_b1">Développement d'un chatbot IA basé sur RAG (Transformers, FAISS, LangChain) pour la recherche documentaire interne.</li>
+          <li data-i18n="proj3_b2">Digitalisation de processus d'habilitation avec Django, PostgreSQL et React, réduisant de 50% le temps de traitement.</li>
+          <li data-i18n="proj3_b3">Conception de scripts ETL et intégration d'APIs pour l'interopérabilité entre systèmes.</li>
+        </ul>
+        <div class="project-stack">
+          <span>RAG</span><span>LangChain</span><span>FAISS</span><span>LLM</span><span>Django</span><span>PostgreSQL</span><span>React</span><span>ETL</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section" id="skills">
+    <div class="section-head">
+      <span class="section-num">03</span>
+      <h2 class="section-title" data-i18n="skills_title">Compétences</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h3 data-i18n="skills_ml">IA &amp; Machine Learning</h3>
+        <div class="skill-tags">
+          <span>LLM</span><span>RAG</span><span>Deep Learning</span><span>Machine Learning</span>
+          <span>Computer Vision</span><span>NLP</span><span>Reinforcement Learning</span>
+          <span>PyTorch</span><span>TensorFlow</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3 data-i18n="skills_lang">Langages &amp; Data</h3>
+        <div class="skill-tags">
+          <span>Python</span><span>C</span><span>R</span><span>SQL</span>
+          <span>PostgreSQL</span><span>Data Engineering</span><span>ETL</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3 data-i18n="skills_ops">MLOps &amp; Cloud</h3>
+        <div class="skill-tags">
+          <span>Docker</span><span>AWS</span><span>MLflow</span><span>Triton</span>
+          <span>TensorRT</span><span>ONNX</span><span>Linux</span><span>Bash</span>
+          <span>Git</span><span>Jira</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3 data-i18n="skills_web">Web &amp; Frameworks</h3>
+        <div class="skill-tags">
+          <span>Django</span><span>React</span><span>LangChain</span><span>FAISS</span>
+        </div>
+      </div>
+    </div>
+    <div class="soft-skills">
+      <h3 data-i18n="skills_soft">Savoir-être &amp; savoir-faire</h3>
+      <div class="soft-tags">
+        <span data-i18n="soft1">Autonomie &amp; curiosité</span>
+        <span data-i18n="soft2">Esprit analytique</span>
+        <span data-i18n="soft3">Esprit d'équipe</span>
+        <span data-i18n="soft4">Force de proposition</span>
+        <span data-i18n="soft5">Résolution de problèmes complexes</span>
+        <span data-i18n="soft6">Veille technologique &amp; recherche appliquée</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="section" id="education">
+    <div class="section-head">
+      <span class="section-num">04</span>
+      <h2 class="section-title" data-i18n="education_title">Parcours &amp; Formation</h2>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <span class="tl-date">Sept. 2024 — <span data-i18n="present">Présent</span></span>
+          <h3 data-i18n="edu1_title">Master 2 — Intelligence Artificielle &amp; Data Science</h3>
+          <p class="tl-place">UPEC, Créteil (France)</p>
+          <p class="tl-desc" data-i18n="edu1_desc">Graduate Programme — spécialisation avancée en IA.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <span class="tl-date">Sept. 2019 — Sept. 2024</span>
+          <h3 data-i18n="edu2_title">Diplôme d'Ingénieur — Grande École</h3>
+          <p class="tl-place">ENSAM, Meknès (Maroc)</p>
+          <p class="tl-desc" data-i18n="edu2_desc">Spécialité Intelligence Artificielle &amp; Data Science.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <span class="tl-date" data-i18n="extra">Activités</span>
+          <h3 data-i18n="edu3_title">Engagement &amp; certifications</h3>
+          <p class="tl-desc" data-i18n="edu3_desc">
+            Club Intelligence Artificielle (ENSAM) — projets IA &amp; échanges internationaux A2IA ·
+            ALX Software Engineer · Volleyball en compétition.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="section-head center">
+      <span class="section-num">05</span>
+      <h2 class="section-title" data-i18n="contact_title">Travaillons ensemble</h2>
+    </div>
+    <p class="contact-lead" data-i18n="contact_lead">
+      Une opportunité, un projet IA, ou simplement envie d'échanger ? Ma boîte mail est ouverte.
+    </p>
+    <a href="mailto:dkhissi11soufiane@gmail.com" class="btn btn-primary btn-lg">dkhissi11soufiane@gmail.com</a>
+    <div class="contact-socials">
+      <a href="https://github.com/11Falcon" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/soufiane-dkhissi-555061240/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="tel:+33667689560">+33 6 67 68 95 60</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Soufiane Dkhissi · <span data-i18n="footer">Conçu avec passion &amp; un peu d'IA</span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
